@@ -1,83 +1,43 @@
 # 🌳💧 Water-Green Infrastructure Design System
 
-**Автоматизированная система проектирования водно-зелёной инфраструктуры с интеграцией CAD/BIM и использованием ИИ-агентов**
-
-[![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://python.org)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active-green.svg)](README.md)
+**Автоматизированная система проектирования водно-зелёной инфраструктуры**
 
 ---
 
-## 📋 Описание
+## 📦 Репозиторий
 
-Эта система автоматизирует процесс проектирования водно-зелёной инфраструктуры, включая:
-
-- **Анализ участка**: рельеф (DEM), гидрология, растительность
-- **Генеральный план**: распределение зон, плотность застройки, TOD
-- **Детальное проектирование**: улицы с озеленением, парки, водно-болотные угодья
-- **Оценка проекта**: экосистемные услуги, устойчивость (LEED/BREEAM), стоимость
-- **CAD/BIM интеграция**: экспорт в IFC, DWG, GeoJSON
+**https://github.com/annamironets/water-green-infrastructure**
 
 ---
 
 ## 🚀 Быстрый старт
 
-### Шаг 1: Установка зависимостей
+### Шаг 1: Клонирование
+
+```bash
+git clone https://github.com/annamironets/water-green-infrastructure.git
+cd water-green-infrastructure
+```
+
+### Шаг 2: Установка зависимостей
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Шаг 2: Запуск системы
+### Шаг 3: Запуск системы
 
 ```bash
 python src/orchestration.py
 ```
 
-### Шаг 3: Проверка результатов
+### Шаг 4: Проверка результатов
 
 Откройте папку `output/` — там появятся:
 - `site_analysis.json` — анализ участка
 - `masterplan.json` — генеральный план
 - `evaluation.json` — оценка проекта
 - `green_zones.png` — визуализация зон
-
----
-
-## 📁 Структура проекта
-
-```
-water-green-infrastructure/
-├── src/                    # Исходный код
-│   ├── analysis/          # Анализ участка (рельеф, гидрология)
-│   ├── masterplan/        # Генеральный план (зоны, плотность)
-│   ├── detailed/          # Детальное проектирование (улицы, парки)
-│   ├── evaluation/        # Оценка (экосистемные услуги, стоимость)
-│   ├── cad_bim/          # CAD/BIM интеграция (экспорт в IFC, DWG)
-│   ├── utils/            # Вспомогательные модули
-│   └── orchestration.py   # Главный скрипт
-├── data/                  # Входные данные
-├── output/                # Результаты
-├── tests/                 # Тесты
-└── docs/                  # Документация
-```
-
----
-
-## 🎯 Интеграция с ИИ-агентами
-
-Система использует установленные навыки:
-
-| Навык ИИ-агента | Модуль системы |
-|-----------------|----------------|
-| `site-analysis` | `SiteAnalyzer` |
-| `masterplan-design` | `MasterplanDesigner` |
-| `street-design` | `StreetDesigner` |
-| `public-space-design` | `PublicSpaceDesigner` |
-| `architectural-design-workflow` | `ArchitecturalDesigner` |
-| `design-evaluation` | `EcosystemServicesEvaluator`, `SustainabilityScorer` |
-| `urban-calculator` | `UrbanCalculator` |
-| `cost-estimation` | `CostEstimator` |
 
 ---
 
@@ -102,24 +62,20 @@ water-green-infrastructure/
 
 ---
 
-## 🎨 Визуализация результатов
+## 🎯 Интеграция с ИИ-агентами
 
-### Вариант 1: Через Python
+Система использует установленные навыки:
 
-```python
-from PIL import Image
-Image.open('output/green_zones.png').show()
-```
-
-### Вариант 2: Через браузер
-
-Просто откройте файл `output/green_zones.png` — он откроется в браузере!
-
-### Вариант 3: Через QGIS
-
-1. Откройте QGIS
-2. Layer → Add Layer → Add Vector Layer
-3. Выберите `output/masterplan.geojson`
+| Навык ИИ-агента | Модуль системы |
+|-----------------|----------------|
+| `site-analysis` | `SiteAnalyzer` |
+| `masterplan-design` | `MasterplanDesigner` |
+| `street-design` | `StreetDesigner` |
+| `public-space-design` | `PublicSpaceDesigner` |
+| `architectural-design-workflow` | `ArchitecturalDesigner` |
+| `design-evaluation` | `EcosystemServicesEvaluator`, `SustainabilityScorer` |
+| `urban-calculator` | `UrbanCalculator` |
+| `cost-estimation` | `CostEstimator` |
 
 ---
 
@@ -166,24 +122,33 @@ pip cache purge
 
 ---
 
+## 🎨 Визуализация результатов
+
+### Вариант 1: Через Python
+
+```python
+from PIL import Image
+Image.open('output/green_zones.png').show()
+```
+
+### Вариант 2: Через браузер
+
+Просто откройте файл `output/green_zones.png` — он откроется в браузере!
+
+### Вариант 3: Через QGIS
+
+1. Откройте QGIS
+2. Layer → Add Layer → Add Vector Layer
+3. Выберите `output/masterplan.geojson`
+
+---
+
 ## 📞 Поддержка
 
 При возникновении вопросов:
 1. Проверьте `docs/QUICK_START.md`
 2. Посмотрите примеры в `docs/examples.py`
 3. Проверьте логи в `output/`
-
----
-
-## 🎓 Краткое резюме
-
-| Функционал | Описание |
-|------------|----------|
-| **Анализ участка** | DEM, крутизна склонов, водосборные бассейны |
-| **Генеральный план** | Зоны (водные, зелёные, смешанные), плотность, TOD |
-| **Детальное проектирование** | Улицы с озеленением, дождевые сады, парки |
-| **Оценка проекта** | Экосистемные услуги, LEED/BREEAM, ROI |
-| **CAD/BIM** | Экспорт в IFC, DWG, GeoJSON |
 
 ---
 
